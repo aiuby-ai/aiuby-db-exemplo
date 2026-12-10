@@ -1,0 +1,9 @@
+{
+  "name": "aiuby-db-exemplo-prisma",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Prova do step db_migrate (Prisma) da AIUBY. Usa o schema prova_prisma, separado das tabelas Flyway.",
+  "devDependencies": {
+    "prisma": "6.19.3"
+  }
+}
